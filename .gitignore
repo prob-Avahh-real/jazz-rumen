@@ -5,20 +5,3 @@ dist/
 # Capacitor 原生工程（按需在本地生成，不入库）
 android/
 ios/
-
-# Build, cache & secret exclusions
-.env
-.env.*
-!.env.example
-.npm-cache/
-.build/
-DerivedData/
-.gradle/
-android/app/build/
-android/build/
-android/.gradle/
-__pycache__/
-.venv/
-*.apk
-*.aab
-*.ipa
